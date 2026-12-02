@@ -74,8 +74,8 @@ public class Day1 {
         int lowestB = (Integer)((Map.Entry)entries.get(1)).getKey();
         int lowestC = (Integer)((Map.Entry)entries.get(2)).getKey();
         int answerB = lowestA * lowestB * lowestC;
-        //we now have the three least occuring numbers
-        System.out.println("The lowest occuring three numbers are : " + lowestA + " , " + lowestB + " , " + lowestC);
+        //we now have the three least occurring numbers
+        System.out.println("The lowest occurring three numbers are : " + lowestA + " , " + lowestB + " , " + lowestC);
         System.out.println("When multiplied together this answer is " + answerB);
         // here the answer for part 2 is printed.
 
