@@ -51,9 +51,9 @@ public class Day2 {
 
         }
 
-        long finish1= System.nanoTime();
-        long duration1 = finish1 - start;
-        System.out.println("Duration of part : " + duration1/1_000_000.0);
+        //long finish1= System.nanoTime();
+        //long duration1 = finish1 - start;
+        //System.out.println("Duration of part : " + duration1/1_000_000.0);
         System.out.println("Answer A - Distance Travelled : " + total);
 
         //part 2
@@ -96,9 +96,9 @@ public class Day2 {
 
         System.out.println(colourCount);
         long finish2 = System.nanoTime();
-        long duration2 = finish2 - start2;
+        //long duration2 = finish2 - start2;
         long superDuration = finish2 - start;
-        System.out.println("Duration of part : " + duration2/1_000_000.0);
+        //System.out.println("Duration of part : " + duration2/1_000_000.0);
         System.out.println("SuperDuration : " + superDuration/1_000_000.0);
         System.out.println("Answer B - Distance Travelled : " + total);
 
