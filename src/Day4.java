@@ -86,34 +86,36 @@ public class Day4 {
 
         String ultiCode = uberCode.toString();
 
-        int total =0;
+        int totala =0;
         long start = System.nanoTime();
-        /*for(String barcode : barcodes)
+        for(String barcode : barcodes)
         {
             for(int length = 1; length <= barcode.length(); length++) //for the length of the barcode input check the minimum
             {
                 if(patternWorks(barcode , length))//this will trigger as soon as the length makes sense. (No conflicts)
                 {
-                    System.out.println("Pattern works with length " + length);
-                    total += length;
+                    //System.out.println("Pattern works with length " + length);
+                    totala += length;
                     break;
                 }
             }
-        }*/
+        }
+
+        int totalb=0;
 
         for(int length = 1; length <= ultiCode.length(); length++) //for the length of the barcode input check the minimum
         {
             if(patternWorks(ultiCode , length))//this will trigger as soon as the length makes sense. (No conflicts)
             {
                 System.out.println("Pattern works with length " + length);
-                total += length;
+                totalb += length;
                 break;
             }
         }
 
         long finish = System.nanoTime();
         double took = (finish - start) / 1_000_000;
-        System.out.println("Total instructions needed = " + total);
+        System.out.println("Total instructions needed = " + totala + "\nTOtal instructions needed for concacted string = " + totalb);
         System.out.println("Took " + took + "ms to compute");
     }
 }
